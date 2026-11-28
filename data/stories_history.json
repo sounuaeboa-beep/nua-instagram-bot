@@ -725,5 +725,31 @@
     "texts": [
       "Chegou a Essencial, olha só"
     ]
+  },
+  {
+    "date": "2026-11-28T20:36:38.149930+00:00",
+    "set": "mito",
+    "product": "invisible",
+    "frames": [
+      {
+        "frame": "pergunta",
+        "media_id": "18435007168145126"
+      },
+      {
+        "frame": "resposta",
+        "media_id": "17930479620431502"
+      },
+      {
+        "frame": "produto",
+        "media_id": "18115271510223359"
+      }
+    ],
+    "photos": [
+      "lib:lifestyle/shoot-2-9.jpg"
+    ],
+    "texts": [
+      "Kit com 5 calcinhas sai mais barato por peça do que comprar uma só.",
+      "Pagar menos por peça? Dá."
+    ]
   }
 ]
