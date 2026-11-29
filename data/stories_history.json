@@ -751,5 +751,27 @@
       "Kit com 5 calcinhas sai mais barato por peça do que comprar uma só.",
       "Pagar menos por peça? Dá."
     ]
+  },
+  {
+    "date": "2026-11-29T01:40:19.697607+00:00",
+    "set": "dica",
+    "product": "sculpt",
+    "frames": [
+      {
+        "frame": "dica",
+        "media_id": "18106422284652403"
+      },
+      {
+        "frame": "produto",
+        "media_id": "18120213893466539"
+      }
+    ],
+    "photos": [
+      "lib:lifestyle/shoot-3-3.jpg"
+    ],
+    "texts": [
+      "Dica rápida: kit de 3 ou 5?",
+      "Escolha a sua no link na bio"
+    ]
   }
 ]
