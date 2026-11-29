@@ -773,5 +773,29 @@
       "Dica rápida: kit de 3 ou 5?",
       "Escolha a sua no link na bio"
     ]
+  },
+  {
+    "date": "2026-11-29T20:55:40.520438+00:00",
+    "set": "escolha",
+    "product": "essencial",
+    "frames": [
+      {
+        "frame": "escolha",
+        "media_id": "18115398527462321"
+      },
+      {
+        "frame": "produto",
+        "media_id": "18351828340254220"
+      }
+    ],
+    "photos": [
+      "store:48132533747942",
+      "real:essencial/CLT100 - CAQUI - FRONT - M2.jpg",
+      "lib:lifestyle/shoot-2-5.jpg"
+    ],
+    "texts": [
+      "Qual você levaria hoje: 1 ou 2?",
+      "Boa escolha, o dia agradece"
+    ]
   }
 ]
