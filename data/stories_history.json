@@ -797,5 +797,26 @@
       "Qual você levaria hoje: 1 ou 2?",
       "Boa escolha, o dia agradece"
     ]
+  },
+  {
+    "date": "2026-11-30T02:13:14.537827+00:00",
+    "set": "novo",
+    "product": "invisible",
+    "frames": [
+      {
+        "frame": "novo",
+        "media_id": "17996406339065965"
+      },
+      {
+        "frame": "produto",
+        "media_id": "18126271886038771"
+      }
+    ],
+    "photos": [
+      "real:invisible/CLF200 - SKIN - BACK - M2.jpg"
+    ],
+    "texts": [
+      "Novo no feed: Invisible fio dental"
+    ]
   }
 ]
