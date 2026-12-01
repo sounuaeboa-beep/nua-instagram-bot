@@ -840,5 +840,27 @@
       "Fio dental: cor certa embaixo da roupa",
       "Qual cor é a sua?"
     ]
+  },
+  {
+    "date": "2026-12-01T09:36:04.307631+00:00",
+    "set": "dica",
+    "product": "essencial",
+    "frames": [
+      {
+        "frame": "dica",
+        "media_id": "18125388203058902"
+      },
+      {
+        "frame": "produto",
+        "media_id": "17920881843266058"
+      }
+    ],
+    "photos": [
+      "real:essencial/CLT100 - SKIN - FRONT - M3.jpg"
+    ],
+    "texts": [
+      "Roupa justa? Escolha forro de algodão",
+      "Sem marca, sem pensar nisso"
+    ]
   }
 ]
