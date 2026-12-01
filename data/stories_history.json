@@ -818,5 +818,27 @@
     "texts": [
       "Novo no feed: Invisible fio dental"
     ]
+  },
+  {
+    "date": "2026-12-01T03:13:39.574013+00:00",
+    "set": "dica",
+    "product": "sculpt",
+    "frames": [
+      {
+        "frame": "dica",
+        "media_id": "18125395531959994"
+      },
+      {
+        "frame": "produto",
+        "media_id": "18109749473543865"
+      }
+    ],
+    "photos": [
+      "store:49382405308646"
+    ],
+    "texts": [
+      "Fio dental: cor certa embaixo da roupa",
+      "Qual cor é a sua?"
+    ]
   }
 ]
