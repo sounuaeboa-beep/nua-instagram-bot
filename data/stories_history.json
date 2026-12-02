@@ -862,5 +862,26 @@
       "Roupa justa? Escolha forro de algodão",
       "Sem marca, sem pensar nisso"
     ]
+  },
+  {
+    "date": "2026-12-02T11:20:14.046819+00:00",
+    "set": "kit",
+    "product": "invisible",
+    "frames": [
+      {
+        "frame": "kit",
+        "media_id": "17875306722647660"
+      },
+      {
+        "frame": "precos",
+        "media_id": "18356115310271856"
+      }
+    ],
+    "photos": [
+      "store:48132543611110"
+    ],
+    "texts": [
+      "Leve 5 e gaste menos"
+    ]
   }
 ]
