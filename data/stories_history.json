@@ -883,5 +883,26 @@
     "texts": [
       "Leve 5 e gaste menos"
     ]
+  },
+  {
+    "date": "2026-12-02T16:26:43.126979+00:00",
+    "set": "novo",
+    "product": "sculpt",
+    "frames": [
+      {
+        "frame": "novo",
+        "media_id": "18124933516947817"
+      },
+      {
+        "frame": "produto",
+        "media_id": "18130031164986971"
+      }
+    ],
+    "photos": [
+      "real:sculpt/CMF300 - GREEN - BACK - M1.jpg"
+    ],
+    "texts": [
+      "Sculpt novo no feed"
+    ]
   }
 ]
