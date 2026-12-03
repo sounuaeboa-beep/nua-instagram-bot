@@ -904,5 +904,31 @@
     "texts": [
       "Sculpt novo no feed"
     ]
+  },
+  {
+    "date": "2026-12-03T15:25:14.485940+00:00",
+    "set": "mito",
+    "product": "essencial",
+    "frames": [
+      {
+        "frame": "pergunta",
+        "media_id": "18654544984008460"
+      },
+      {
+        "frame": "resposta",
+        "media_id": "17951016048360885"
+      },
+      {
+        "frame": "produto",
+        "media_id": "18148543852595343"
+      }
+    ],
+    "photos": [
+      "real:essencial/CLT100 - SKIN - BACK - M2.jpg"
+    ],
+    "texts": [
+      "Calcinha sem costura aparente evita marca embaixo de roupa justa.",
+      "Sem costura aparente, sem drama"
+    ]
   }
 ]
