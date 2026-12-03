@@ -930,5 +930,27 @@
       "Calcinha sem costura aparente evita marca embaixo de roupa justa.",
       "Sem costura aparente, sem drama"
     ]
+  },
+  {
+    "date": "2026-12-03T20:46:43.750301+00:00",
+    "set": "dica",
+    "product": "invisible",
+    "frames": [
+      {
+        "frame": "dica",
+        "media_id": "17948812335364066"
+      },
+      {
+        "frame": "produto",
+        "media_id": "18011533730791189"
+      }
+    ],
+    "photos": [
+      "real:invisible/CLF200 - WHITE - BACK - M3.jpg"
+    ],
+    "texts": [
+      "Dica rápida: kit sai mais em conta",
+      "Escolha o seu kit"
+    ]
   }
 ]
