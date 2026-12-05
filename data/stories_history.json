@@ -976,5 +976,26 @@
       "Qual dessas você escolhe hoje: 1 ou 2?",
       "Sculpt: conforto pro dia todo"
     ]
+  },
+  {
+    "date": "2026-12-05T02:40:21.172964+00:00",
+    "set": "novo",
+    "product": "essencial",
+    "frames": [
+      {
+        "frame": "novo",
+        "media_id": "17900889687420872"
+      },
+      {
+        "frame": "produto",
+        "media_id": "18101586815123706"
+      }
+    ],
+    "photos": [
+      "lib:lifestyle/shoot-3-5.jpg"
+    ],
+    "texts": [
+      "Essencial: conforto que você sente"
+    ]
   }
 ]
