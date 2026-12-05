@@ -997,5 +997,27 @@
     "texts": [
       "Essencial: conforto que você sente"
     ]
+  },
+  {
+    "date": "2026-12-05T20:56:53.867213+00:00",
+    "set": "dica",
+    "product": "invisible",
+    "frames": [
+      {
+        "frame": "dica",
+        "media_id": "18135995782751833"
+      },
+      {
+        "frame": "produto",
+        "media_id": "17958990834038174"
+      }
+    ],
+    "photos": [
+      "real:invisible/CLF200 - WHITE - FRONT - M2.jpg"
+    ],
+    "texts": [
+      "Dica rápida: kit sai mais em conta",
+      "Conta feita, escolha tranquila"
+    ]
   }
 ]
