@@ -1019,5 +1019,23 @@
       "Dica rápida: kit sai mais em conta",
       "Conta feita, escolha tranquila"
     ]
+  },
+  {
+    "date": "2026-12-06T01:55:17.962673+00:00",
+    "set": "dica",
+    "product": "sculpt",
+    "frames": [
+      {
+        "frame": "dica",
+        "media_id": "18074399585609167"
+      }
+    ],
+    "photos": [
+      "lib:lifestyle/shoot-2-9.jpg"
+    ],
+    "texts": [
+      "Dica rápida: compare o preço por peça",
+      "Conta feita, bolso agradece"
+    ]
   }
 ]
