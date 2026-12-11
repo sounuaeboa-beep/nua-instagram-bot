@@ -93,18 +93,19 @@ def publish_carousel(image_urls: list[str], caption: str) -> str:
             f"{GRAPH}/{user_id}/media",
             data={"image_url": url, "is_carousel_item": "true", "access_token": token}, timeout=60,
         ))["id"]
-        _wait(child, tries=15, delay=2)
+        _wait(child, tries=30, delay=3)
         children.append(child)
     return _publish({"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption}, tries=30, delay=3)
 
 
 def publish_image(image_url: str, caption: str) -> str:
-    return _publish({"image_url": image_url, "caption": caption}, tries=15, delay=2)
+    # Instagram usually processes an image in seconds but sometimes takes over a minute: wait up to ~90 s
+    return _publish({"image_url": image_url, "caption": caption}, tries=30, delay=3)
 
 
 def publish_story(image_url: str) -> str:
     """A Story frame (image). The API cannot add stickers (poll, question, link), so text lives on the image."""
-    return _publish({"media_type": "STORIES", "image_url": image_url}, tries=15, delay=2)
+    return _publish({"media_type": "STORIES", "image_url": image_url}, tries=30, delay=3)
 
 
 def publish_reel(video_url: str, caption: str) -> str:
