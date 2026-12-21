@@ -1,9 +1,11 @@
 name: Daily Instagram Post
 
+# RETIRED 2026-12-21: automatic posting switched off (nu.a moves to Meta's own tools, e.g. Muse).
+# The schedule was removed; to restart, put back:
+#   schedule:
+#     - cron: "45 12 * * *"  # 09:45 BRT
+#     - cron: "45 20 * * *"  # 17:45 BRT
 on:
-  schedule:
-    - cron: "45 12 * * *"  # 09:45 BRT
-    - cron: "45 20 * * *"  # 17:45 BRT
   workflow_dispatch:        # manual run; dry run builds everything but publishes nothing
     inputs:
       dry_run:

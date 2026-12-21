@@ -1,3 +1,5 @@
+> **RETIRED on 2026-12-21.** Automatic posting and comment replies are switched off (no schedules). nu.a moved to Meta's own tools. The code is kept so it can be restarted: see the comments at the top of the two workflow files.
+
 # nua-instagram-bot
 
 One automatic Instagram post per day for @nu.a.

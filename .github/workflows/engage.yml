@@ -4,9 +4,10 @@ name: Reply to comments
 # private message to anyone who comments the keyword (QUERO). Switches: data/settings.json.
 # When a comment needs a person (complaint, order problem, a reply the reviewer blocked), the last step fails on
 # purpose so GitHub emails you; the run log lists the comments under "NEEDS A HUMAN".
+# RETIRED 2026-12-21: comment auto-replies switched off. To restart, put back under "on:":
+#   schedule:
+#     - cron: "*/20 * * * *"
 on:
-  schedule:
-    - cron: "*/20 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
